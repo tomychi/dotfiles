@@ -1,5 +1,6 @@
 7zip
 alacritty
+alsa-utils
 android-tools
 appmenu-gtk-module
 arandr
@@ -7,6 +8,8 @@ base
 base-devel
 bat
 bitwarden
+bluez
+bluez-utils
 cage
 cbatticon
 cloudflared
@@ -49,8 +52,6 @@ grub
 gsimplecal
 gutenprint
 gvfs
-gvfs-afc
-gvfs-gphoto2
 htop
 ibus
 ifuse

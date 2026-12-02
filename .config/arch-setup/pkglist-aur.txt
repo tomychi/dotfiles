@@ -10,6 +10,8 @@ nitrogen
 picom-git
 postman-bin
 qtile-extras
+rose-pine-cursor
+rose-pine-gtk-theme-full
 ttf-google-fonts-typewolf
 ventoy-bin
 webkit2gtk
